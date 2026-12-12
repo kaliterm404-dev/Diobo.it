@@ -11,10 +11,17 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   async redirects() {
     // vecchie pagine "stili" (concept 3D rimossi): redirect permanente alla home
-    return [{ source: "/stili/:path*", destination: "/", permanent: true }];
+    return [
+      { source: "/stili/:path*", destination: "/", permanent: true },
+      // anteprima temporanea, non collegata da nessuna pagina: da togliere insieme a public/democinzia
+      { source: "/democinzia", destination: "/democinzia/index.html", permanent: false },
+    ];
   },
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      { source: "/democinzia/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+    ];
   },
 };
 
