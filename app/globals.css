@@ -239,3 +239,12 @@ html { scroll-padding-top: 4.5rem; }
 .contact-ok { color: #4ade80; font-family: var(--font-exo2); font-size: 1.1rem; text-align: center; }
 .contact-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 @media (max-width: 560px) { .contact-row { grid-template-columns: 1fr; } }
+
+/* ===== Bottoncino sotto il modulo contatti, verso /simulazione ===== */
+.pyramid-door { margin-top: 1.6rem; padding: .4rem .9rem; border-radius: 999px; border: 1px solid rgba(253,224,171,.45); background: rgba(5,5,20,.6); color: #fde6b3; font-family: var(--font-exo2); font-size: .8rem; text-decoration: none; opacity: .8; transition: opacity .3s, box-shadow .3s; }
+.pyramid-door:hover, .pyramid-door:focus-visible { opacity: 1; box-shadow: 0 0 18px rgba(253,200,120,.5); }
+
+/* ===== Grafico dei voti in /simulazione ===== */
+.voti-riga { display: grid; grid-template-columns: 11rem 1fr 2.2rem; align-items: center; gap: .7rem; }
+.voti-nome { color: #e0e7ff; font-size: .9rem; }
+@media (max-width: 560px) { .voti-riga { grid-template-columns: 1fr 2.2rem; gap: .25rem .7rem; } .voti-nome { grid-column: 1 / -1; } }

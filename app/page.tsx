@@ -942,6 +942,7 @@ export default function Home() {
             <span style={{ display: "block", color: "#818cf8", fontSize: "0.9rem", marginTop: "0.5rem" }}>Bologna e provincia di persona · tutta Italia da remoto</span>
           </p>
           <ContactForm />
+          <a href="/simulazione" className="pyramid-door">E se fosse tutto un programma?</a>
         </section>
 
         {/* FOOTER */}

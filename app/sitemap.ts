@@ -12,6 +12,7 @@ const UPDATED: Record<string, string> = {
   "/guide/spf-dkim-dmarc": "2026-11-07",
   "/guide/propagazione-dns": "2026-11-08",
   "/guide/comandi-windows": "2026-11-08",
+  "/simulazione": "2026-12-13",
   "/chi-siamo": "2026-11-07",
   "/privacy": "2026-11-08",
 };
@@ -29,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/guide/spf-dkim-dmarc", 0.8, "yearly"),
     page("/guide/propagazione-dns", 0.8, "yearly"),
     page("/guide/comandi-windows", 0.8, "monthly"),
+    page("/simulazione", 0.7, "yearly"),
     page("/chi-siamo", 0.6, "yearly"),
     page("/privacy", 0.2, "yearly"),
   ];

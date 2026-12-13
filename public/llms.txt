@@ -32,6 +32,10 @@ Il sito offre strumenti di rete gratuiti, senza registrazione, utilizzabili da p
 - [Guida propagazione DNS](https://www.diobo.it/guide/propagazione-dns): quanto dura (TTL, nameserver, registro .it), come controllarla, come cambiare DNS senza disservizio.
 - [Contatti](https://www.diobo.it/#contatti): modulo di contatto oppure email info@diobo.it. Bologna e provincia di persona, tutta Italia da remoto.
 
+## Riflessioni
+
+- [Viviamo in una simulazione? La Grande Piramide e la velocità della luce](https://www.diobo.it/simulazione): l'ipotesi della simulazione raccontata dall'autore, la coincidenza tra la latitudine della piramide di Cheope (29,979° N) e le cifre della velocità della luce, la verifica statistica con regole fissate prima (100 monumenti, 10 costanti: una coincidenza così esce per caso circa 1 volta su 9; circa 1 su 400 restringendo ai monumenti e alle costanti più importanti), la controprova su 34.278 città (49 coincidenze dello stesso tipo) e le posizioni firmate di quattro modelli AI, che non concordano del tutto con l'autore né tra loro. Conclusione: l'ipotesi non si può dimostrare né smentire.
+
 ## Servizi
 
 - [Home e servizi](https://www.diobo.it/): siti web, assistenza IT, dominio ed email professionali, grafica e logo. Per informazioni: info@diobo.it.
