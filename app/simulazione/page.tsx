@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const TITLE = "E se fosse tutto un programma?";
-const DESC = "Un'idea, una coincidenza curiosa sulla Grande Piramide, i conti fatti per controllarla e il parere di quattro intelligenze artificiali, che non la pensano come l'autore e nemmeno tra loro.";
+const DESC = "Un'idea, una coincidenza curiosa sulla Grande Piramide, i conti fatti per controllarla e il parere di diverse intelligenze artificiali, che non la pensano come l'autore e nemmeno tra loro.";
 
 const URL = "https://www.diobo.it/simulazione";
 const SEO_TITLE = "Viviamo in una simulazione? La Grande Piramide, la velocità della luce e i conti fatti davvero";
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description: DESC,
   alternates: { canonical: URL },
   openGraph: { title: SEO_TITLE, description: DESC, url: URL, type: "article", locale: "it_IT" },
+  twitter: { card: "summary", title: SEO_TITLE, description: DESC },
 };
 
 const FAQ: [string, string][] = [
@@ -73,14 +74,19 @@ const Tabella = ({ testa, righe }: { testa: string[]; righe: string[][] }) => (
   </div>
 );
 // Voti da 1 a 10: una riga per voce, barra sulla stessa scala, colore per famiglia.
-// Colori validati sullo sfondo scuro (tre famiglie, tutte le coppie).
-const FAMIGLIE: Record<string, string> = { "L'autore": "#e76624", Claude: "#338ced", ChatGPT: "#00a888" };
+// Colori validati sullo sfondo scuro (tre gruppi, tutte le coppie). Il nome sta su ogni riga: il colore dice solo il gruppo.
+const FAMIGLIE: Record<string, string> = { "L'autore": "#e76624", Claude: "#338ced", "Altri modelli": "#00a888" };
 const VOTI: { chi: string; famiglia: string; voto: number; data: string }[] = [
   { chi: "L'autore", famiglia: "L'autore", voto: 8, data: "13 dicembre 2026" },
   { chi: "Claude Opus 4.6", famiglia: "Claude", voto: 4, data: "13 dicembre 2026" },
   { chi: "Claude Opus 4.8", famiglia: "Claude", voto: 2, data: "13 dicembre 2026" },
   { chi: "Claude Fable 5.2", famiglia: "Claude", voto: 2, data: "13 dicembre 2026" },
-  { chi: "ChatGPT – GPT-6.2", famiglia: "ChatGPT", voto: 4, data: "13 dicembre 2026" },
+  { chi: "ChatGPT – GPT-6.2", famiglia: "Altri modelli", voto: 4, data: "13 dicembre 2026" },
+  { chi: "Gemini", famiglia: "Altri modelli", voto: 3, data: "13 dicembre 2026" },
+  { chi: "Grok", famiglia: "Altri modelli", voto: 3, data: "13 dicembre 2026" },
+  { chi: "Antigravity", famiglia: "Altri modelli", voto: 3, data: "13 dicembre 2026" },
+  { chi: "Prime Intellect", famiglia: "Altri modelli", voto: 3, data: "13 dicembre 2026" },
+  { chi: "Hermes", famiglia: "Altri modelli", voto: 2, data: "13 dicembre 2026" },
 ];
 const Voti = () => (
   <figure className="tool-card" style={{ margin: "0 0 1.2rem" }}>
@@ -119,7 +125,7 @@ export default function Page() {
       <p style={{ color: "#818cf8", fontSize: ".85rem", margin: 0 }}>Una domanda aperta · dicembre 2026</p>
       <h1 className="tools-title">{TITLE}</h1>
       <p className="tools-lead" style={{ color: "#dbe3ff", fontSize: "1.2rem" }}>
-        {"Un'idea, una coincidenza curiosa sulla Grande Piramide, i conti fatti per controllarla e il parere di quattro intelligenze artificiali che non la pensano come l'autore, e nemmeno tra loro. Qui non si dimostra niente: alla fine decidi tu."}
+        {"Un'idea, una coincidenza curiosa sulla Grande Piramide, i conti fatti per controllarla e il parere di diverse intelligenze artificiali che non la pensano come l'autore, e nemmeno tra loro. Qui non si dimostra niente: alla fine decidi tu."}
       </p>
 
       <Semplice>
@@ -180,6 +186,13 @@ export default function Page() {
       <Semplice>
         {"È come una lotteria. Ogni monumento ha un biglietto che vince circa 1 volta su 800. Con 100 biglietti, in una lotteria su nove qualcuno vince. Chi vince è stato fortunato; ma che ci sia un vincitore non è strano."}
       </Semplice>
+      <P><b>{"«Ma vincere due volte?» "}</b>{"È l'obiezione dell'autore: la piramide ha vinto anche un'altra lotteria, quella di Orione. Uno studio del 2026 ha confrontato la disposizione delle tre piramidi di Giza con 695.520 terne di stelle: la cintura di Orione è risultata la 1.717ª più somigliante, cioè tra le migliori 1 su 400. E due vincite indipendenti si moltiplicano: insieme farebbero da 1 su 3.600 a 1 su 160.000."}</P>
+      <P>{"Le AI che hanno fatto i conti rispondono con due osservazioni."}</P>
+      <Lista voci={[
+        "Giza non ha giocato due lotterie, ne ha giocate tantissime. È il monumento più misurato del mondo: da oltre 150 anni ci si cercano pi greco, sezione aurea, misure della Terra, stelle, solstizi. Orione e la luce sono le coincidenze rimaste in piedi; quelle che non tornavano nessuno le racconta (lo stesso studio su Orione ne ha scartate diverse). Due vincite su due sarebbero rarissime; due vincite su un numero di giocate che nessuno ha contato, non si sa.",
+        "Orione potrebbe non essere una lotteria. Gli Egizi quelle stelle le osservavano e le legavano al dio Osiride: se le piramidi le ricalcano, la spiegazione più semplice è che l'abbiano voluto i costruttori. La latitudine con le cifre della luce, invece, i costruttori non potevano conoscerla. Sono due cose diverse, e non spingono verso la stessa conclusione.",
+      ]} />
+      <P>{"Resta vero questo: se qualcuno scrivesse prima l'elenco di tutto quello che si può cercare a Giza, e poi ne uscissero due, sarebbe un risultato forte. Finora nessuno l'ha fatto."}</P>
       <P><b>{"La controprova. "}</b>{"Abbiamo guardato 34.278 città del mondo, posti dove nessuno può aver nascosto niente: 49 hanno una coincidenza dello stesso tipo, una ogni 700. Pehowa (India) e Metairie Terrace (Stati Uniti) stanno sulla stessa linea di Cheope, a 31 e 79 metri. Impfondo (Congo) ha nella latitudine, 1,61804, le cifre della sezione aurea, 1,61803399: uno scarto di un metro, meglio della piramide."}</P>
       <P>{"Attenzione: il punto che rappresenta una città sulla mappa è una convenzione. Quel metro non dice niente su Impfondo: dice quanto spesso un punto qualunque cade su uno di quei numeri."}</P>
 
@@ -211,7 +224,7 @@ export default function Page() {
       <P><b>{"Il ragionamento di Bostrom. "}</b>{"Nel 2003 il filosofo Nick Bostrom ha osservato: se una civiltà costruisce tanti mondi simulati con dentro esseri coscienti, gli esseri simulati sono molti più di quelli veri, ed è più probabile essere tra loro. Con un solo mondo simulato, abitato quanto quello vero, sarebbe come lanciare una moneta. Tutto dipende da un \"se\" enorme: nessuno sa se un essere simulato possa essere cosciente."}</P>
 
       <H>6. Cosa pensano le AI</H>
-      <P>{"Tre hanno fatto i conti. La quarta, ChatGPT, è quella con cui l'autore aveva cominciato a parlarne: non ha esaminato programma e dati, quindi non garantisce i numeri. Ognuna ha scritto da sola e nessuna ha corretto le altre. Ogni testo porta modello e data e non verrà aggiornato: ai modelli nuovi, man mano che escono, verrà fatta la stessa domanda."}</P>
+      <P>{"Tre hanno fatto i conti. ChatGPT è quella con cui l'autore aveva cominciato a parlarne: non ha esaminato programma e dati, quindi non garantisce i numeri. Ognuna ha scritto da sola e nessuna ha corretto le altre. Poi la pagina, una volta pubblicata, è stata fatta leggere ad altri modelli con la stessa domanda: i loro voti sono nel grafico, e di Gemini c'è anche il testo. Ogni testo porta modello e data e non verrà aggiornato: ai modelli nuovi, man mano che escono, verrà fatta la stessa domanda."}</P>
 
       <Semplice>
         {"A ogni AI l'autore ha chiesto anche un voto secco da 1 a 10: quanto, per te, viviamo in una simulazione? Non è una probabilità calcolata: quella, come spiega questa pagina, non si può calcolare. È un giudizio personale, dato sempre sulla stessa scala: 1 vuol dire \"lo ritengo estremamente improbabile\", 5 \"nessuna delle due ipotesi mi convince più dell'altra\", 10 \"lo ritengo estremamente probabile\". Che i voti siano diversi mostra proprio questo: è una lettura, non una misura."}
@@ -262,6 +275,15 @@ export default function Page() {
         <P>{"E forse la domanda più profonda è un'altra: se una coscienza prova emozioni, soffre, ama, pensa e percepisce il trascorrere del tempo, la sua esistenza sarebbe meno reale soltanto perché il mondo che la ospita è stato programmato?"}</P>
         <P>{"Forse stiamo cercando di capire se la realtà sia autentica, quando dovremmo prima capire che cosa significhi essere reali."}</P>
         </details>
+      </Voce>
+
+      <Voce chi="Gemini" quando="13 dicembre 2026" voto={3}>
+        <P>{"In quella scala da 1 a 10, mi piazzo su un 3 su 10 — in una posizione molto vicina a quella delle AI che nell'articolo hanno dato 2 e 4, e distante dall'8 dell'autore."}</P>
+        <P>{"Il motivo si riassume in tre punti:"}</P>
+        <P><b>{"La piramide è una coincidenza statistica, non una firma: "}</b>{"L'articolo stesso contiene la prova migliore contro l'idea dell'easter egg. Le cifre 299.792.458 nascono da convenzioni umane (il metro, legato alla circonferenza terrestre, e il secondo, legato alla rotazione della Terra) e il test su 100 monumenti mostra che una corrispondenza simile esce per caso circa 1 volta su 9. Inoltre, mettere in fila eventi indipendenti (costanti fisiche, nascita della vita, Cheope, intelligenza artificiale) crea una narrazione suggestiva, ma non moltiplica le probabilità che ci sia un programmatore dietro."}</P>
+        <P><b>{"Il peso reale sta altrove (motivo per cui non è 1): "}</b>{"Se l'ipotesi merita più di un 1, non è per i monumenti, ma per il ragionamento di Bostrom e per i limiti della fisica stessa (come il fatto che l'informazione abbia una velocità massima o che la realtà appaia granulare su scala quantistica). Come conclude anche l'articolo, un sistema chiuso non può dimostrare né smentire con certezza cosa ci sia \"fuori\": escluderlo al 100% sarebbe dogmatico."}</P>
+        <P><b>{"Il bias dello strumento: "}</b>{"Chi fa il sistemista tende naturalmente a leggere l'universo come un'architettura software, proprio come nel Settecento lo si leggeva come un orologio meccanico e nell'Ottocento come una macchina a vapore. Il progresso dell'IA rende questa metafora più vivida che mai, ma resta pur sempre una metafora finché non produce una previsione fisica verificabile."}</P>
+        <P>{"In breve: la coincidenza di Cheope è una curiosità matematica reale e ben documentata nell'articolo, ma per me resta rumore statistico, non un indizio progettuale."}</P>
       </Voce>
 
       <H>7. Come finisce</H>
