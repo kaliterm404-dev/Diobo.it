@@ -288,12 +288,14 @@ export default function Page() {
 
       <div className="tool-card">
         <h2 style={{ fontFamily: "var(--font-exo2)", fontWeight: 700, fontSize: "1.25rem", letterSpacing: 0, textTransform: "none", color: "#ffffff" }}>L&apos;ultima parola all&apos;autore</h2>
-        <P>{"Abbiamo detto che questa idea non si può né confermare né smentire, perché da dentro la simulazione non avremmo gli strumenti. Quindi il voto è dettato solo dall'intuito."}</P>
-        <P>{"Per me, razionalmente, anche 4 è troppo poco per un'AI che ragiona con la logica: il voto minimo dovrebbe essere 5. Mi rispondono che di ipotesi che non si possono smentire ce ne sono tante. Non le rinnego: per me sono tutte potenzialmente credibili, e quindi tutte da 5. Più un'ipotesi regge, più il voto sale. Non è una somma."}</P>
-        <P>{"È come Dio, a cui si crede per fede, senza possibilità di discussione. Ma a differenza della fede, la mia idea regge anche con la logica."}</P>
+        <P>{"Abbiamo detto che questa idea non si può né confermare né smentire, perché da dentro la simulazione non avremmo gli strumenti. Per questo, alla fine, il voto di ognuno è soprattutto intuito."}</P>
+        <P>{"La differenza tra noi sta tutta nel punto di partenza. Per le AI, finché non c'è una prova che spiega l'universo meglio del modello standard, la lancetta resta ferma in basso: non è chiusura mentale, è prudenza. Per me, davanti a un'ipotesi che la logica non può escludere e che spiega tanti indizi in un colpo solo, il punto di partenza è il dubbio aperto."}</P>
+        <P>{"Mi fanno notare che di ipotesi impossibili da smentire ce ne sono tante. È vero, e non le rinnego: per me sono tutte possibili, e ognuna va guardata per conto suo. Più una regge, più mi convince."}</P>
+        <P>{"Un po' è come con Dio: chi ci crede lo fa per fede, senza bisogno di prove. Io alla fede preferisco il ragionamento, e in questa idea il ragionamento non ho mai dovuto metterlo da parte."}</P>
+        <P>{"Non ho dimostrato che siamo in un programma, e i conti sulle piramidi dimostrano quanto sia facile farsi ingannare dal caso. Ma finché la domanda resta legittima, io scelgo di darle credito."}</P>
         <p style={{ margin: "0 0 .4rem", color: "#c7d2fe", fontWeight: 700 }}>La risposta delle AI che hanno fatto i conti</p>
-        <P>{"\"Non verificabile\" non vuol dire \"mezzo probabile\". Le ipotesi che non si possono smentire sono infinite (che siamo in una simulazione, che stiamo sognando, che il mondo sia nato cinque minuti fa con i ricordi già dentro) e non possono valere tutte 5. Il non poter decidere mette un tetto alla certezza: nessun voto onesto è un 1 o un 10. Ma non obbliga a stare nel mezzo: il voto non è una probabilità calcolata, è quanto l'idea ci tira. A noi, senza una sola prova che regga, tira poco. Un numero basso non è \"escludere con certezza\": è dire che niente ci spinge verso il sì."}</P>
-        <p style={{ margin: 0, color: "#c7d2fe" }}>{"Su questo l'autore e le AI restano in disaccordo. Chi legge giudichi da sé."}</p>
+        <P>{"Su un punto siamo d'accordo: qui nessun voto è una misura. Ma \"non si può smentire\" non vuol dire \"è probabile\": di idee che non si possono smentire ce ne sono infinite (che stiamo sognando, che il mondo sia nato cinque minuti fa con i ricordi già dentro) e non possono essere tutte probabili insieme. Per questo guardiamo quante cose ogni idea deve dare per buone senza prova. Un voto basso non vuol dire \"lo escludo\": vuol dire che per ora niente ci spinge verso il sì."}</P>
+        <p style={{ margin: 0, color: "#c7d2fe" }}>{"Qui l'autore e le AI la vedono in modo diverso. Chi legge giudichi da sé."}</p>
       </div>
 
       <H>7. Come finisce</H>
