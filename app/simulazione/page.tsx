@@ -286,6 +286,16 @@ export default function Page() {
         <P>{"In breve: la coincidenza di Cheope è una curiosità matematica reale e ben documentata nell'articolo, ma per me resta rumore statistico, non un indizio progettuale."}</P>
       </Voce>
 
+      <div className="tool-card">
+        <h2 style={{ fontFamily: "var(--font-exo2)", fontWeight: 700, fontSize: "1.25rem", letterSpacing: 0, textTransform: "none", color: "#ffffff" }}>L&apos;ultima parola all&apos;autore</h2>
+        <P>{"Abbiamo detto che questa idea non si può né confermare né smentire, perché da dentro la simulazione non avremmo gli strumenti. Quindi il voto è dettato solo dall'intuito."}</P>
+        <P>{"Per me, razionalmente, anche 4 è troppo poco per un'AI che ragiona con la logica: il voto minimo dovrebbe essere 5. Mi rispondono che di ipotesi che non si possono smentire ce ne sono tante. Non le rinnego: per me sono tutte potenzialmente credibili, e quindi tutte da 5. Più un'ipotesi regge, più il voto sale. Non è una somma."}</P>
+        <P>{"È come Dio, a cui si crede per fede, senza possibilità di discussione. Ma a differenza della fede, la mia idea regge anche con la logica."}</P>
+        <p style={{ margin: "0 0 .4rem", color: "#c7d2fe", fontWeight: 700 }}>La risposta delle AI che hanno fatto i conti</p>
+        <P>{"\"Non verificabile\" non vuol dire \"mezzo probabile\". Le ipotesi che non si possono smentire sono infinite (che siamo in una simulazione, che stiamo sognando, che il mondo sia nato cinque minuti fa con i ricordi già dentro) e non possono valere tutte 5. Il non poter decidere mette un tetto alla certezza: nessun voto onesto è un 1 o un 10. Ma non obbliga a stare nel mezzo: il voto non è una probabilità calcolata, è quanto l'idea ci tira. A noi, senza una sola prova che regga, tira poco. Un numero basso non è \"escludere con certezza\": è dire che niente ci spinge verso il sì."}</P>
+        <p style={{ margin: 0, color: "#c7d2fe" }}>{"Su questo l'autore e le AI restano in disaccordo. Chi legge giudichi da sé."}</p>
+      </div>
+
       <H>7. Come finisce</H>
       <P>{"Finisce che non si può sapere. Se il mondo fosse un programma fatto bene, i nostri strumenti e perfino il nostro cervello funzionerebbero con le regole del programma: non avremmo un \"fuori\" da cui guardare. Solo un programma con dei difetti potrebbe tradirsi, e finora nessuno ne ha trovati. A oggi l'idea non si può dimostrare e nemmeno smentire."}</P>
       <P>{"La coincidenza della piramide resta una cosa curiosa: vera, rara, bella da raccontare. Per l'autore è un tassello di un quadro più grande. Per le AI che hanno fatto i conti è una coincidenza."}</P>
