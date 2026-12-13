@@ -347,5 +347,4 @@ td:first-child { font: 500 1.45rem/1.2 var(--serif); color: var(--inchiostro); }
 @media (max-width: 960px) { .prosa { columns: 1; } }
 /* ---------- Modifiche del 13/12: logo, nome e motto in oro ---------- */
 .marchio b, .marchio small { color: #DDBE7A; }
-/* Su telefono la foto sotto «Calendario corsi» resta senza contesto: si toglie. */
-@media (max-width: 960px) { .percorsi .fianco figure { display: none; } }
+@media (max-width: 960px) { .percorsi .fianco figure { margin-inline: auto; width: min(100%, 320px); } }
