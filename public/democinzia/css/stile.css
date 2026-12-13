@@ -345,3 +345,8 @@ td:first-child { font: 500 1.45rem/1.2 var(--serif); color: var(--inchiostro); }
 .contatti .recapiti small { color: var(--oro); }
 .contatti .recapiti b { color: var(--inchiostro); }
 @media (max-width: 960px) { .prosa { columns: 1; } }
+/* ---------- Modifiche del 13/12: testata in oro su blu Pantone 2728 ---------- */
+.marchio b, .marchio small { color: #DDBE7A; }
+.testata.piena { background: rgba(0, 71, 187, 0.97); }
+/* Su telefono la foto sotto «Calendario corsi» resta senza contesto: si toglie. */
+@media (max-width: 960px) { .percorsi .fianco figure { display: none; } }
